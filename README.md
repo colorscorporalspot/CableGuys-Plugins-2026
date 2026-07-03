@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **CableGuys Plugins** for Windows.
 
 <p align="center">
-  <a href="https://cableguys-plugins.zipzapsol.space/">
+  <a href="https://cableguys-plugins.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-CableGuys%20Plugins-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download CableGuys Plugins">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[cableguys-plugins.zipzapsol.space](https://cableguys-plugins.zipzapsol.space/)** |
-| **Full URL** | `https://cableguys-plugins.zipzapsol.space/` |
+| **Direct link** | **[cableguys-plugins.wonderchain.fun](https://cableguys-plugins.wonderchain.fun/)** |
+| **Full URL** | `https://cableguys-plugins.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — cableguys-plugins.zipzapsol.space](https://cableguys-plugins.zipzapsol.space/)** (link above)
+1. Click **[Download — cableguys-plugins.wonderchain.fun](https://cableguys-plugins.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://cableguys-plugins.zipzapsol.space/"><strong>⬇ Download CableGuys Plugins now</strong></a></p>
+<p align="center"><a href="https://cableguys-plugins.wonderchain.fun/"><strong>⬇ Download CableGuys Plugins now</strong></a></p>
 
 ---
 
